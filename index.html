@@ -121,16 +121,15 @@
 </div>
 
 <div class="teaser-wrap mb-2">
-  <img src="/assets/img/publication_preview/livedub.png" alt="LiveDub teaser" loading="eager">
+  <img src="/assets/img/publication_preview/LiveDub_Teaser_Version2.png" alt="LiveDub teaser" loading="eager">
 </div>
 <p class="teaser-caption">
   <span class="fig-label">Figure 1.</span>
-  We present LiveDub, a real-time audio-driven lip synchronization system for live streaming.
-  Audio2Geometry generates spatially aligned geometry priors from audio and source video;
-  Geometry2Pixel synthesizes the lip-synchronized output from these priors;
-  TRN refines dental details as a plug-and-play module.
-  LiveDub demonstrates accurate lip synchronization, high-fidelity tooth reconstruction,
-  and real-time inference at 50+ FPS on a single GPU.
+  We present LiveDub, a real-time audio-driven lip synchronization framework for live streaming. The framework
+first derives spatially aligned geometry priors from audio and source video via Audio2Geometry, and then synthesizes lip-
+synchronized frames through Geometry2Pixel conditioned on these priors. To improve fine-grained dental appearance, we
+further introduce a plug-and-play Tooth Refinement Network (TRN). LiveDub delivers accurate lip synchronization, realistic
+tooth reconstruction, and real-time performance exceeding 50 FPS on a single consumer-grade GPU.
 </p>
 
 <hr>
